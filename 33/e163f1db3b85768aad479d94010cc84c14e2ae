@@ -1,0 +1,16 @@
+fla/ops/common/chunk_o.py
+  h_fbfe759a18c826 273
+tests/ops/test_gdn_kernels.py
+  h_fbfe759a18c826 885-918
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "33e163f1db3b85768aad479d94010cc84c14e2ae",
+  "prompts": {},
+  "humans": {
+    "h_fbfe759a18c826": {
+      "author": "onezero-harmony <89588822+onezero-harmony@users.noreply.github.com>"
+    }
+  }
+}
